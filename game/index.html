@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Senja Pinball — a dusk pinball table</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #0d0919; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { text-align: center; }
+  canvas {
+    display: block;
+    box-sizing: border-box;
+    width: min(1280px, 100vw);
+    height: auto;
+    background: #120d2b;
+    border: 1px solid #3d2f6b;
+    border-radius: 8px;
+    cursor: crosshair;
+  }
+  .hint { color: #9a8fc4; font: 13px/1.6 system-ui, sans-serif; margin-top: 8px; }
+  .hint b { color: #f5f0ff; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div class="hint"><b>Z</b> / <b>←</b> left flipper &nbsp;·&nbsp; <b>/</b> / <b>→</b> right flipper &nbsp;·&nbsp; hold <b>Space</b> to charge the plunger, release to launch &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>R</b> restart &nbsp;·&nbsp; <b>M</b> mute</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
